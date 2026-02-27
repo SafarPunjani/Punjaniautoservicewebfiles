@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Punjani Auto Rickshaw Service | Premium Auto in Jamnagar</title>
+<meta name="description" content="Premium auto rickshaw service in Jamnagar with 15+ years of trusted driving experience. Local rides and special booking (Vardhi) available in Jivapar, Khavdi, Aamra, Rajkot and nearby areas.">
+<meta name="keywords" content="Jamnagar auto service, Auto rickshaw Jamnagar, Jamnagar taxi service, Jivapar auto service, Khavdi auto, Jamnagar local auto, Jamnagar airport auto, Jamnagar green city auto, Vardhi auto Jamnagar, Special auto booking Jamnagar, Rajkot auto from Jamnagar">
+<meta property="og:title" content="Punjani Auto Rickshaw Service | Premium Auto in Jamnagar">
+<meta property="og:description" content="Trusted auto service in Jamnagar with 15+ years experience. Local rides & special booking (Vardhi) available.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;color:#333;background:#fff;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,h5,h6{font-family:'Poppins',sans-serif}
+a{text-decoration:none;color:inherit}
+ul{list-style:none}
+img{max-width:100%;display:block}
+.fade{opacity:0;transform:translateY(40px);transition:all .7s cubic-bezier(.25,.46,.45,.94)}
+.fade.active{opacity:1;transform:translateY(0)}
+
+/* Top Bar */
+.top-bar{background:#0B0B0B;height:42px;display:flex;align-items:center;justify-content:center;padding:0 20px;gap:28px}
+.top-bar a{color:rgba(255,255,255,.75);font-size:12px;font-weight:500;display:flex;align-items:center;gap:6px;transition:color .3s;letter-spacing:.3px}
+.top-bar a:hover{color:#F4B400}
+.top-bar .divider{width:1px;height:14px;background:rgba(255,255,255,.1)}
+
+/* Header */
+.main-header{background:rgba(255,255,255,.98);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);box-shadow:0 1px 0 rgba(0,0,0,.06);position:sticky;top:0;z-index:1000}
+.header-inner{max-width:1100px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:14px}
+.brand img{width:72px;height:72px;border-radius:50%;border:3px solid #F4B400;object-fit:cover;box-shadow:0 4px 16px rgba(244,180,0,.15)}
+.brand-text h1{font-size:21px;font-weight:800;color:#0B0B0B;line-height:1.15;letter-spacing:-.3px}
+.brand-text span{font-size:10.5px;letter-spacing:3.5px;color:#aaa;text-transform:uppercase;font-weight:500}
+.nav-links{display:flex;gap:4px;align-items:center}
+.nav-links a{font-size:14px;font-weight:500;color:#666;padding:10px 18px;border-radius:8px;transition:all .3s;position:relative}
+.nav-links a:hover{color:#0B0B0B;background:rgba(0,0,0,.03)}
+.nav-links a.active{color:#0B0B0B;font-weight:600;background:rgba(244,180,0,.08)}
+.nav-links a.active::after{content:'';position:absolute;bottom:4px;left:50%;transform:translateX(-50%);width:18px;height:2.5px;background:#F4B400;border-radius:3px}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:10px}
+.hamburger span{width:22px;height:2px;background:#0B0B0B;border-radius:2px;transition:all .3s}
+.mobile-nav{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(11,11,11,.97);z-index:2000;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.mobile-nav.open{display:flex}
+.mobile-nav a{color:rgba(255,255,255,.6);font-size:17px;font-weight:600;padding:15px 40px;border-radius:12px;width:80%;max-width:300px;text-align:center;transition:all .3s;font-family:'Poppins',sans-serif}
+.mobile-nav a:hover{color:#fff;background:rgba(244,180,0,.1)}
+.mobile-nav .close-btn{position:absolute;top:20px;right:24px;font-size:26px;color:rgba(255,255,255,.4);cursor:pointer;width:48px;height:48px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:rgba(255,255,255,.05);transition:all .3s}
+.mobile-nav .close-btn:hover{color:#fff;background:rgba(255,255,255,.1)}
+
+/* Hero */
+.hero{position:relative;min-height:88vh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}
+.hero-bg{position:absolute;inset:0;z-index:1}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,11,.78) 0%,rgba(11,11,11,.65) 40%,rgba(11,11,11,.85) 100%);z-index:2}
+.hero-content{position:relative;z-index:3;padding:100px 24px 120px;max-width:780px}
+.hero .badge{display:inline-flex;align-items:center;gap:8px;background:rgba(244,180,0,.08);border:1px solid rgba(244,180,0,.15);color:#F4B400;font-size:11px;font-weight:600;padding:8px 24px;border-radius:50px;margin-bottom:36px;letter-spacing:1.5px;text-transform:uppercase}
+.hero .badge .dot{width:7px;height:7px;background:#F4B400;border-radius:50%;animation:dotPulse 2s infinite}
+@keyframes dotPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.3;transform:scale(.6)}}
+.hero h2{font-size:48px;font-weight:900;color:#fff;margin-bottom:18px;line-height:1.1;letter-spacing:-.5px}
+.hero h2 em{font-style:normal;color:#F4B400}
+.hero .hero-sub{color:rgba(255,255,255,.45);font-size:16px;max-width:520px;margin:0 auto 22px;line-height:1.75;font-weight:300}
+.hero .hero-tag{display:inline-flex;align-items:center;gap:8px;color:#F4B400;font-size:12.5px;font-weight:600;margin-bottom:40px;letter-spacing:.5px}
+.hero .hero-tag span{width:5px;height:5px;background:#F4B400;border-radius:50%}
+.hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn-primary{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,#F4B400 0%,#D4A017 100%);color:#0B0B0B;font-weight:700;font-size:14.5px;padding:15px 34px;border-radius:10px;transition:all .3s;cursor:pointer;border:none;box-shadow:0 4px 20px rgba(244,180,0,.25);letter-spacing:.2px;font-family:'Inter',sans-serif}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 32px rgba(244,180,0,.4)}
+.btn-secondary{display:inline-flex;align-items:center;gap:10px;background:transparent;color:#fff;font-weight:500;font-size:14.5px;padding:15px 34px;border-radius:10px;border:1.5px solid rgba(255,255,255,.12);transition:all .3s;cursor:pointer;font-family:'Inter',sans-serif}
+.btn-secondary:hover{border-color:rgba(255,255,255,.3);background:rgba(255,255,255,.04)}
+.btn-outline{display:inline-flex;align-items:center;gap:10px;background:transparent;color:#0B0B0B;font-weight:600;font-size:14px;padding:14px 30px;border-radius:10px;border:1.5px solid #ddd;transition:all .3s;cursor:pointer;font-family:'Inter',sans-serif}
+.btn-outline:hover{border-color:#F4B400;color:#D4A017}
+
+/* Stats Bar */
+.stats-bar{max-width:1000px;margin:-52px auto 0;padding:0 24px;position:relative;z-index:10}
+.stats-bar-inner{background:linear-gradient(135deg,#111 0%,#1a1a1a 100%);border-radius:18px;display:grid;grid-template-columns:repeat(4,1fr);border:1px solid rgba(255,255,255,.05);box-shadow:0 20px 60px rgba(0,0,0,.3);overflow:hidden}
+.stat-item{padding:32px 16px;text-align:center;border-right:1px solid rgba(255,255,255,.05);transition:background .3s}
+.stat-item:last-child{border-right:none}
+.stat-item:hover{background:rgba(244,180,0,.03)}
+.stat-num{font-size:32px;font-weight:900;color:#F4B400;font-family:'Poppins',sans-serif;line-height:1}
+.stat-label{font-size:10px;color:rgba(255,255,255,.35);margin-top:8px;text-transform:uppercase;letter-spacing:2px;font-weight:500}
+
+/* Sections */
+.section{padding:80px 24px}
+.section-title{text-align:center;margin-bottom:56px}
+.section-title .overline{color:#F4B400;font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:4.5px;margin-bottom:14px;display:flex;align-items:center;justify-content:center;gap:12px}
+.section-title .overline::before,.section-title .overline::after{content:'';width:24px;height:1.5px;background:#F4B400}
+.section-title h2{font-size:36px;font-weight:800;color:#0B0B0B;margin-bottom:12px;letter-spacing:-.4px}
+.section-title p{color:#888;font-size:15px;max-width:460px;margin:0 auto;line-height:1.65;font-weight:300}
+.bg-light{background:#F5F5F5}
+
+/* Two Service Cards */
+.service-types{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:1100px;margin:0 auto}
+.st-card{background:#fff;border-radius:14px;padding:44px 36px;border:1px solid #eee;transition:all .4s;position:relative;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.04)}
+.st-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,#F4B400,#D4A017);transform:scaleX(0);transition:transform .4s;transform-origin:left}
+.st-card:hover::before{transform:scaleX(1)}
+.st-card:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(0,0,0,.07)}
+.st-card .st-icon{font-size:40px;margin-bottom:18px;display:inline-flex;align-items:center;justify-content:center;width:78px;height:78px;background:linear-gradient(135deg,rgba(244,180,0,.1),rgba(244,180,0,.03));border-radius:18px}
+.st-card .st-tag{display:inline-block;background:rgba(244,180,0,.08);color:#D4A017;font-size:10px;font-weight:700;padding:5px 14px;border-radius:50px;text-transform:uppercase;letter-spacing:2px;margin-bottom:14px;border:1px solid rgba(244,180,0,.12)}
+.st-card h3{font-size:22px;font-weight:800;color:#0B0B0B;margin-bottom:12px;letter-spacing:-.2px}
+.st-card p{color:#888;font-size:13.5px;line-height:1.8;margin-bottom:22px;font-weight:300}
+.st-card ul{margin-bottom:26px}
+.st-card ul li{color:#666;font-size:13px;padding:5px 0;display:flex;align-items:center;gap:10px;font-weight:400}
+.st-card ul li::before{content:'✓';color:#F4B400;font-weight:700;font-size:13px}
+
+/* Areas Grid */
+.areas-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:1060px;margin:0 auto}
+.area-card{background:#fff;border:1px solid #eee;border-radius:12px;padding:26px 18px;text-align:center;transition:all .4s;cursor:default;position:relative;overflow:hidden}
+.area-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#F4B400,#D4A017);transform:scaleX(0);transition:transform .4s;transform-origin:left}
+.area-card:hover::before{transform:scaleX(1)}
+.area-card:hover{border-color:#F4B400;box-shadow:0 6px 20px rgba(244,180,0,.06);transform:translateY(-4px)}
+.area-card .icon{font-size:22px;margin-bottom:8px;display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;background:rgba(244,180,0,.06);border-radius:12px}
+.area-card h4{font-weight:700;font-size:14px;color:#0B0B0B}
+
+/* Values Grid */
+.values-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1100px;margin:0 auto}
+.value-card{background:#fff;border-radius:14px;padding:44px 28px;text-align:center;border:1px solid #eee;transition:all .4s;position:relative;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.03)}
+.value-card:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(0,0,0,.06)}
+.value-card .v-icon{font-size:38px;margin-bottom:20px;display:inline-flex;align-items:center;justify-content:center;width:76px;height:76px;background:linear-gradient(135deg,rgba(244,180,0,.1),rgba(244,180,0,.03));border-radius:18px}
+.value-card h4{font-size:18px;font-weight:700;margin-bottom:10px;color:#0B0B0B}
+.value-card p{color:#888;font-size:13.5px;line-height:1.75;font-weight:300}
+.value-card .card-num{position:absolute;top:16px;right:20px;font-size:50px;font-weight:900;color:rgba(0,0,0,.025);line-height:1}
+
+/* Driver Section */
+.driver-section{max-width:1100px;margin:0 auto;display:flex;align-items:stretch;background:#fff;border-radius:18px;overflow:hidden;border:1px solid #eee;box-shadow:0 10px 36px rgba(0,0,0,.05)}
+.driver-img-wrap{flex:0 0 400px;position:relative;overflow:hidden;background:#0B0B0B}
+.driver-img-wrap img{width:100%;height:100%;object-fit:cover;object-position:top center;min-height:520px;transition:transform .8s cubic-bezier(.25,.46,.45,.94)}
+.driver-img-wrap:hover img{transform:scale(1.03)}
+.driver-img-wrap .img-badge{position:absolute;top:20px;left:20px;background:rgba(244,180,0,.9);color:#0B0B0B;font-size:10.5px;font-weight:700;padding:7px 16px;border-radius:8px;letter-spacing:1px;text-transform:uppercase;z-index:3}
+.driver-img-wrap .img-overlay{position:absolute;bottom:0;left:0;right:0;height:160px;background:linear-gradient(transparent,rgba(0,0,0,.45));z-index:2}
+.driver-info{flex:1;padding:52px 48px;display:flex;flex-direction:column;justify-content:center}
+.driver-info .label{color:#F4B400;font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:4.5px;margin-bottom:10px;display:flex;align-items:center;gap:10px}
+.driver-info .label::before{content:'';width:24px;height:1.5px;background:#F4B400}
+.driver-info h3{font-size:30px;font-weight:800;color:#0B0B0B;margin-bottom:6px}
+.driver-info .role{color:#F4B400;font-weight:700;font-size:13px;margin-bottom:26px;display:inline-flex;align-items:center;gap:8px}
+.driver-info .role::before{content:'';width:7px;height:7px;background:#F4B400;border-radius:50%}
+.driver-info p{color:#888;font-size:14.5px;line-height:1.8;margin-bottom:28px;font-weight:300}
+.driver-stats{display:flex;gap:16px}
+.driver-stat{text-align:center;padding:14px 18px;background:#F5F5F5;border-radius:10px;flex:1}
+.driver-stat .num{font-size:22px;font-weight:800;color:#0B0B0B}
+.driver-stat span{font-size:9.5px;color:#aaa;display:block;margin-top:3px;text-transform:uppercase;letter-spacing:1px}
+
+/* Contact Strip */
+.contact-strip{background:#0B0B0B;padding:80px 24px}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:960px;margin:0 auto}
+.contact-item{background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.05);border-radius:14px;padding:32px 22px;text-align:center;transition:all .4s}
+.contact-item:hover{background:rgba(255,255,255,.05);border-color:rgba(244,180,0,.15);transform:translateY(-3px)}
+.contact-item .c-icon{font-size:24px;margin-bottom:12px;display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;background:rgba(244,180,0,.06);border-radius:14px}
+.contact-item p{color:rgba(255,255,255,.3);font-size:10.5px;margin-bottom:6px;text-transform:uppercase;letter-spacing:1.5px;font-weight:500}
+.contact-item a,.contact-item h4{color:#fff;font-size:14px;font-weight:600;transition:color .3s}
+.contact-item a:hover{color:#F4B400}
+
+/* Map */
+.map-section{padding:0 24px 80px;max-width:1100px;margin:0 auto;text-align:center}
+.map-wrap{border-radius:16px;overflow:hidden;border:1px solid #eee;box-shadow:0 6px 20px rgba(0,0,0,.04)}
+
+/* Footer */
+.footer{background:#0B0B0B;padding:60px 24px 0;border-top:1px solid rgba(255,255,255,.04)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px;max-width:1100px;margin:0 auto;padding-bottom:44px;border-bottom:1px solid rgba(255,255,255,.05)}
+.footer-grid .col img{width:56px;height:56px;border-radius:50%;border:2px solid rgba(244,180,0,.2);margin-bottom:14px;opacity:.85}
+.footer-grid .col .f-brand{color:#fff;font-size:17px;font-weight:700;display:block;margin-bottom:8px;font-family:'Poppins',sans-serif}
+.footer-grid .col .f-desc{color:rgba(255,255,255,.3);font-size:12.5px;line-height:1.7;max-width:260px;font-weight:300}
+.footer-grid .col h4{color:#F4B400;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:2px;margin-bottom:18px;font-family:'Poppins',sans-serif}
+.footer-grid .col p,.footer-grid .col a{color:rgba(255,255,255,.35);font-size:12.5px;line-height:2.2;display:block;transition:color .3s}
+.footer-grid .col a:hover{color:#F4B400}
+.footer-bottom{max-width:1100px;margin:0 auto;padding:22px 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.footer-bottom p{color:rgba(255,255,255,.2);font-size:11.5px}
+.footer-bottom a{color:#F4B400;font-weight:600;transition:opacity .3s}
+.footer-bottom a:hover{opacity:.7}
+
+/* WhatsApp Float */
+.whatsapp-float{position:fixed;bottom:22px;right:22px;width:58px;height:58px;background:linear-gradient(135deg,#25D366,#128C7E);border-radius:50%;display:flex;align-items:center;justify-content:center;z-index:999;transition:transform .3s;animation:waPulse 2s infinite}
+.whatsapp-float:hover{transform:scale(1.08)}
+.whatsapp-float svg{width:26px;height:26px;fill:#fff}
+@keyframes waPulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}70%{box-shadow:0 0 0 14px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+/* Scroll Top */
+.scroll-top{position:fixed;bottom:88px;right:26px;width:42px;height:42px;background:#fff;border-radius:10px;display:none;align-items:center;justify-content:center;cursor:pointer;z-index:999;border:1px solid #eee;box-shadow:0 4px 14px rgba(0,0,0,.05);transition:all .3s}
+.scroll-top:hover{background:#F4B400;border-color:#F4B400}
+.scroll-top svg{width:15px;height:15px}
+
+/* Responsive */
+@media(max-width:1024px){
+.areas-grid{grid-template-columns:repeat(3,1fr)}
+.driver-img-wrap{flex:0 0 340px}
+.footer-grid{grid-template-columns:1fr 1fr}
+.stats-bar-inner{grid-template-columns:repeat(2,1fr)}
+.stat-item:nth-child(2){border-right:none}
+.stat-item:nth-child(3),.stat-item:nth-child(4){border-top:1px solid rgba(255,255,255,.05)}
+}
+@media(max-width:768px){
+.nav-links{display:none}
+.hamburger{display:flex}
+.hero h2{font-size:32px}
+.hero .hero-sub{font-size:14.5px}
+.hero-content{padding:70px 20px 90px}
+.hero-btns{flex-direction:column;align-items:center}
+.hero-btns .btn-primary,.hero-btns .btn-secondary{width:100%;max-width:320px;justify-content:center}
+.stats-bar{margin-top:-32px}
+.stats-bar-inner{grid-template-columns:repeat(2,1fr)}
+.stat-item{padding:22px 14px}
+.stat-num{font-size:26px}
+.stat-item:nth-child(2){border-right:none}
+.stat-item:nth-child(3),.stat-item:nth-child(4){border-top:1px solid rgba(255,255,255,.05)}
+.service-types{grid-template-columns:1fr;max-width:480px}
+.section{padding:50px 20px}
+.section-title h2{font-size:28px}
+.section-title{margin-bottom:40px}
+.areas-grid{grid-template-columns:repeat(2,1fr);gap:10px}
+.values-grid{grid-template-columns:1fr;max-width:400px;margin:0 auto}
+.driver-section{flex-direction:column;border-radius:14px}
+.driver-img-wrap{flex:none;height:400px}
+.driver-img-wrap img{min-height:400px}
+.driver-info{padding:32px 22px;text-align:center}
+.driver-info .label{justify-content:center}
+.driver-stats{justify-content:center}
+.contact-grid{grid-template-columns:1fr;max-width:400px;margin:0 auto}
+.btn-primary,.btn-secondary{width:100%;justify-content:center;max-width:400px}
+.brand img{width:56px;height:56px}
+.brand-text h1{font-size:17px}
+.brand-text span{font-size:9.5px;letter-spacing:3px}
+.top-bar .divider{display:none}
+.footer-grid{grid-template-columns:1fr;text-align:center;gap:28px}
+.footer-grid .col .f-desc{max-width:100%;margin:0 auto}
+.footer-grid .col img{margin:0 auto 14px}
+.footer-bottom{flex-direction:column;text-align:center;gap:4px;padding:18px 0}
+}
+@media(max-width:380px){
+.hero h2{font-size:26px}
+.areas-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- Top Bar -->
+<div class="top-bar">
+<a href="tel:+919099985054">📞 +91 90999 85054</a>
+<div class="divider"></div>
+<a href="mailto:sayrojpunjani@gmail.com">✉️ sayrojpunjani@gmail.com</a>
+</div>
+
+<!-- Header -->
+<header class="main-header">
+<div class="header-inner">
+<a href="index.html" class="brand">
+<img src="https://raw.githubusercontent.com/SafarPunjani/Punjaniautoservice/main/Logo.png" alt="Punjani Auto Rickshaw Service Logo">
+<div class="brand-text">
+<h1>Punjani Auto</h1>
+<span>Rickshaw Service</span>
+</div>
+</a>
+<nav class="nav-links">
+<a href="index.html" class="active">Home</a>
+<a href="services.html">Services</a>
+<a href="service-areas.html">Service Areas</a>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact</a>
+</nav>
+<div class="hamburger" onclick="openMenu()"><span></span><span></span><span></span></div>
+</div>
+</header>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobileNav">
+<div class="close-btn" onclick="closeMenu()">✕</div>
+<a href="index.html" onclick="closeMenu()">Home</a>
+<a href="services.html" onclick="closeMenu()">Services</a>
+<a href="service-areas.html" onclick="closeMenu()">Service Areas</a>
+<a href="about.html" onclick="closeMenu()">About Us</a>
+<a href="contact.html" onclick="closeMenu()">Contact</a>
+</div>
+
+<!-- Hero — Uses Thumnail.jpg -->
+<section class="hero">
+<div class="hero-bg">
+<img src="https://raw.githubusercontent.com/SafarPunjani/Punjaniautoservice/main/Thumnail.jpg" alt="Punjani Auto Rickshaw Service Jamnagar">
+</div>
+<div class="hero-overlay"></div>
+<div class="hero-content">
+<div class="badge"><span class="dot"></span> Trusted Since 15+ Years</div>
+<h2>Premium Auto Rickshaw Service in <em>Jamnagar</em></h2>
+<p class="hero-sub">Reliable, safe and affordable auto rickshaw service across Jamnagar city, Jivapar, Khavdi and all surrounding areas in Gujarat.</p>
+<div class="hero-tag"><span></span> Local Rides & Special Booking (Vardhi) Available</div>
+<div class="hero-btns">
+<a href="https://wa.me/919099985054" class="btn-primary" target="_blank">📱 Book Now on WhatsApp</a>
+<a href="tel:+919099985054" class="btn-secondary">📞 Call Now</a>
+</div>
+</div>
+</section>
+
+<!-- Stats Bar -->
+<div class="stats-bar">
+<div class="stats-bar-inner fade">
+<div class="stat-item">
+<div class="stat-num counter" data-target="100000">0</div>
+<div class="stat-label">Successful Rides</div>
+</div>
+<div class="stat-item">
+<div class="stat-num">15+</div>
+<div class="stat-label">Years Experience</div>
+</div>
+<div class="stat-item">
+<div class="stat-num">24/7</div>
+<div class="stat-label">Availability</div>
+</div>
+<div class="stat-item">
+<div class="stat-num">100%</div>
+<div class="stat-label">Satisfaction</div>
+</div>
+</div>
+</div>
+
+<!-- Service Types: Local + Vardhi -->
+<section class="section">
+<div class="section-title fade">
+<div class="overline">Our Services</div>
+<h2>How We Serve You</h2>
+<p>Two ways to ride — choose what fits your needs</p>
+</div>
+<div class="service-types">
+<div class="st-card fade">
+<div class="st-icon">🏙️</div>
+<div class="st-tag">Daily Service</div>
+<h3>Local City Rides</h3>
+<p>Regular daily commuting across Jamnagar city with door-to-door pickup and drop-off service.</p>
+<ul>
+<li>Markets & Shopping Areas</li>
+<li>Schools & Colleges</li>
+<li>Hospitals & Clinics</li>
+<li>Offices, Banks & Courts</li>
+</ul>
+<a href="https://wa.me/919099985054" class="btn-primary" target="_blank">Book Local Ride</a>
+</div>
+<div class="st-card fade">
+<div class="st-icon">⭐</div>
+<div class="st-tag">Premium Service</div>
+<h3>Special Booking (Vardhi)</h3>
+<p>Pre-book auto for special occasions, events, outstation trips and planned travel with guaranteed availability.</p>
+<ul>
+<li>Airport & Railway Station Drops</li>
+<li>Wedding & Function Travel</li>
+<li>Outstation — Rajkot, Porbandar</li>
+<li>Emergency & Late Night Rides</li>
+</ul>
+<a href="https://wa.me/919099985054" class="btn-primary" target="_blank">Book Special Ride</a>
+</div>
+</div>
+</section>
+
+<!-- Nearby Areas -->
+<section class="section bg-light">
+<div class="section-title fade">
+<div class="overline">Coverage</div>
+<h2>Service Areas</h2>
+<p>Complete coverage across Jamnagar and all surrounding areas</p>
+</div>
+<div class="areas-grid fade">
+<div class="area-card"><div class="icon">📍</div><h4>Jamnagar City</h4></div>
+<div class="area-card"><div class="icon">📍</div><h4>Jivapar</h4></div>
+<div class="area-card"><div class="icon">📍</div><h4>Khavdi</h4></div>
+<div class="area-card"><div class="icon">📍</div><h4>Aamra</h4></div>
+<div class="area-card"><div class="icon">📍</div><h4>Sikka</h4></div>
+<div class="area-card"><div class="icon">📍</div><h4>Dared</h4></div>
+<div class="area-card"><div class="icon">📍</div><h4>Reliance Area</h4></div>
+<div class="area-card"><div class="icon">📍</div><h4>Green City</h4></div>
+<div class="area-card"><div class="icon">📍</div><h4>Balambadi</h4></div>
+<div class="area-card"><div class="icon">📍</div><h4>Dodhiya</h4></div>
+<div class="area-card"><div class="icon">📍</div><h4>Sarmat</h4></div>
+<div class="area-card"><div class="icon">📍</div><h4>Sapar</h4></div>
+<div class="area-card"><div class="icon">📍</div><h4>Lalpur</h4></div>
+<div class="area-card"><div class="icon">🚗</div><h4>Rajkot</h4></div>
+<div class="area-card"><div class="icon">🚗</div><h4>Porbandar</h4></div>
+<div class="area-card"><div class="icon">🚗</div><h4>Jamnagar District</h4></div>
+</div>
+</section>
+
+<!-- Values -->
+<section class="section">
+<div class="section-title fade">
+<div class="overline">Why Us</div>
+<h2>Why Choose Our Service</h2>
+<p>Our core values that drive every single ride</p>
+</div>
+<div class="values-grid">
+<div class="value-card fade">
+<div class="card-num">01</div>
+<div class="v-icon">🛡️</div>
+<h4>Safety First</h4>
+<p>Your safety is our top priority. Well-maintained vehicle and experienced driving ensure a secure journey every time.</p>
+</div>
+<div class="value-card fade">
+<div class="card-num">02</div>
+<div class="v-icon">⏱️</div>
+<h4>Always Punctual</h4>
+<p>We value your time. Always on schedule, always reliable. Count on us for timely pickups and drop-offs.</p>
+</div>
+<div class="value-card fade">
+<div class="card-num">03</div>
+<div class="v-icon">💰</div>
+<h4>Fair Pricing</h4>
+<p>Transparent pricing with no hidden charges. Quality service at affordable rates for everyone.</p>
+</div>
+</div>
+</section>
+
+<!-- Driver — Uses IMG-20260226-WA0013_1.jpg -->
+<section class="section bg-light">
+<div class="section-title fade">
+<div class="overline">Our Driver</div>
+<h2>Meet the Professional</h2>
+<p>The trusted face behind every safe ride</p>
+</div>
+<div class="driver-section fade">
+<div class="driver-img-wrap">
+<div class="img-badge">15+ Years</div>
+<img src="https://raw.githubusercontent.com/SafarPunjani/Punjaniautoservice/main/IMG-20260226-WA0013_1.jpg" alt="Sayroj Punjani - Professional Auto Driver Jamnagar">
+<div class="img-overlay"></div>
+</div>
+<div class="driver-info">
+<div class="label">Professional Driver</div>
+<h3>Sayroj Punjani</h3>
+<div class="role">Main Driver & Owner</div>
+<p>With over 15 years of dedicated experience in auto rickshaw driving, Sayroj Punjani has deep knowledge of every road and route across Jamnagar. Trusted by hundreds of local families for safe, reliable and comfortable transportation. Available for both local rides and special bookings (Vardhi) across the city and all nearby areas including Rajkot and Porbandar.</p>
+<div class="driver-stats">
+<div class="driver-stat"><div class="num">15+</div><span>Years Exp.</span></div>
+<div class="driver-stat"><div class="num">100K+</div><span>Rides</span></div>
+<div class="driver-stat"><div class="num">16+</div><span>Areas</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Contact Strip -->
+<section class="contact-strip">
+<div class="section-title fade" style="margin-bottom:44px">
+<div class="overline">Get In Touch</div>
+<h2 style="color:#fff">Contact Information</h2>
+<p style="color:rgba(255,255,255,.3)">Reach us through any of these channels</p>
+</div>
+<div class="contact-grid fade">
+<div class="contact-item">
+<div class="c-icon">📞</div>
+<p>Call Us</p>
+<a href="tel:+919099985054">+91 90999 85054</a>
+</div>
+<div class="contact-item">
+<div class="c-icon">✉️</div>
+<p>Email Us</p>
+<a href="mailto:sayrojpunjani@gmail.com">sayrojpunjani@gmail.com</a>
+</div>
+<div class="contact-item">
+<div class="c-icon">📍</div>
+<p>Location</p>
+<h4>Jivapar, Jamnagar – 361006</h4>
+</div>
+</div>
+</section>
+
+<!-- Map -->
+<section class="section map-section">
+<div class="section-title fade">
+<div class="overline">Location</div>
+<h2>Find Us on Map</h2>
+<p>Located in Jivapar, serving all of Jamnagar</p>
+</div>
+<div class="map-wrap fade">
+<iframe src="https://www.google.com/maps?q=Jivapar,Jamnagar&output=embed" width="100%" height="350" style="border:0;display:block;border-radius:12px" allowfullscreen="" loading="lazy"></iframe>
+</div>
+<a href="https://maps.app.goo.gl/1YNaqPCR9Nxnbt9S9" class="btn-primary" target="_blank" style="margin-top:24px">📍 Open in Google Maps</a>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+<div class="footer-grid">
+<div class="col">
+<img src="https://raw.githubusercontent.com/SafarPunjani/Punjaniautoservice/main/Logo.png" alt="Punjani Auto Logo">
+<span class="f-brand">Punjani Auto-Rickshaw Service</span>
+<p class="f-desc">Premium auto rickshaw service in Jamnagar with 15+ years of trusted experience. Local rides and special booking (Vardhi) available.</p>
+</div>
+<div class="col">
+<h4>Contact</h4>
+<p>📞 +91 90999 85054</p>
+<p>✉️ sayrojpunjani@gmail.com</p>
+<p>📍 Jivapar, Jamnagar – 361006</p>
+<a href="https://wa.me/919099985054" style="color:#25D366;margin-top:4px;display:inline-block" target="_blank">💬 WhatsApp Us</a>
+</div>
+<div class="col">
+<h4>Quick Links</h4>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="service-areas.html">Service Areas</a>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact</a>
+</div>
+</div>
+<div class="footer-bottom">
+<p>Punjani Auto Service — All Rights Reserved</p>
+<p>Designed and Created by <a href="https://theonline.in" target="_blank">The Online</a></p>
+</div>
+</footer>
+
+<!-- WhatsApp Float -->
+<a href="https://wa.me/919099985054" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+<svg viewBox="0 0 32 32"><path d="M16.004 0h-.008C7.174 0 0 7.176 0 16c0 3.5 1.132 6.744 3.05 9.378L1.054 31.29l6.154-1.97C9.72 30.998 12.742 32 16.004 32 24.826 32 32 24.822 32 16S24.826 0 16.004 0zm9.32 22.6c-.39 1.1-1.932 2.014-3.18 2.28-.854.18-1.968.324-5.72-1.23-4.8-1.986-7.886-6.857-8.124-7.176-.228-.318-1.926-2.566-1.926-4.894s1.218-3.47 1.65-3.944c.39-.428 1.026-.64 1.636-.64.198 0 .376.01.536.018.432.018.648.042.932.72.354.846 1.218 2.97 1.326 3.186.108.216.216.504.072.804-.138.306-.258.498-.504.768-.246.27-.516.48-.738.642-.246.18-.504.378-.216.744.288.366 1.278 2.112 2.748 3.42 1.89 1.68 3.48 2.202 3.972 2.442.366.18.798.15 1.098-.18.378-.42.846-1.116 1.32-1.8.336-.486.762-.546 1.164-.378.408.162 2.586 1.218 3.03 1.44.444.222.738.33.846.516.108.186.108 1.092-.282 2.19z"/></svg>
+</a>
+
+<!-- Scroll Top -->
+<button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+<svg viewBox="0 0 24 24" fill="none" stroke="#0B0B0B" stroke-width="2.5" stroke-linecap="round"><path d="M18 15l-6-6-6 6"/></svg>
+</button>
+
+<script>
+function openMenu(){document.getElementById('mobileNav').classList.add('open');document.body.style.overflow='hidden'}
+function closeMenu(){document.getElementById('mobileNav').classList.remove('open');document.body.style.overflow=''}
+window.addEventListener('scroll',function(){document.getElementById('scrollTop').style.display=window.scrollY>400?'flex':'none'});
+
+// 100K+ Animated Counter
+function animateCounters(){
+var counters=document.querySelectorAll('.counter');
+counters.forEach(function(counter){
+var target=+counter.getAttribute('data-target');
+var duration=2200;var startTime=null;
+function step(timestamp){
+if(!startTime)startTime=timestamp;
+var progress=Math.min((timestamp-startTime)/duration,1);
+var eased=1-Math.pow(1-progress,3);
+var current=Math.floor(eased*target);
+if(current<1000){counter.innerText=current}
+else{counter.innerText=Math.floor(current/1000)+'K+'}
+if(progress<1){requestAnimationFrame(step)}
+else{counter.innerText='100K+'}
+}
+requestAnimationFrame(step);
+});
+}
+
+// Fade-in on scroll + counter
+function initFade(){
+var els=document.querySelectorAll('.fade');var counterDone=false;
+var observer=new IntersectionObserver(function(entries){
+entries.forEach(function(entry){
+if(entry.isIntersecting){
+entry.target.classList.add('active');
+if(!counterDone&&entry.target.querySelector('.counter')){animateCounters();counterDone=true}
+observer.unobserve(entry.target);
+}
+});
+},{threshold:0.15});
+els.forEach(function(el){observer.observe(el)});
+}
+document.addEventListener('DOMContentLoaded',initFade);
+</script>
+</body>
+</html>
